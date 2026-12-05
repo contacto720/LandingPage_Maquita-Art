@@ -48,7 +48,7 @@ export class CatalogController {
     article.innerHTML = `
       <div>
         <button type="button" data-quick-view class="w-full block text-left overflow-hidden focus:outline-none group" aria-label="Vista rápida de ${product.title}">
-          <img src="${product.image}" alt="${product.alt}" class="w-full h-60 object-cover ${imgPos} transition-transform duration-300 group-hover:scale-105">
+          <img src="${product.image}" alt="${product.alt}" loading="lazy" decoding="async" class="w-full h-60 object-cover ${imgPos} transition-transform duration-300 group-hover:scale-105">
         </button>
         <div class="p-gutter-lg flex flex-col gap-gutter-xs">
           <span class="font-label text-label-sm text-light-on-surface-variant uppercase" data-design-text-token="label-sm">${product.categoryLabel}</span>
