@@ -44,3 +44,52 @@ For CI servers and headless environments, generate a new token with firebase log
 For CI servers and headless environments, generate a new token with firebase login:ci
 [error] 
 [error] Error: Assertion failed: resolving hosting target of a site with no site name or target name. This should have caused an error earlier
+[debug] [2026-12-06T01:16:00.177Z] ----------------------------------------------------------------------
+[debug] [2026-12-06T01:16:00.182Z] Command:       C:\Program Files\nodejs\node.exe C:\Users\User\AppData\Roaming\npm\node_modules\firebase-tools\lib\bin\firebase.js deploy --only hosting
+[debug] [2026-12-06T01:16:00.183Z] CLI Version:   15.37.0
+[debug] [2026-12-06T01:16:00.183Z] Platform:      win32
+[debug] [2026-12-06T01:16:00.184Z] Node Version:  v24.14.0
+[debug] [2026-12-06T01:16:00.184Z] Detected Agent: unknown
+[debug] [2026-12-06T01:16:00.184Z] Time:          Sat Dec 05 2026 20:16:00 GMT-0500 (hora estándar de Perú)
+[debug] [2026-12-06T01:16:00.184Z] ----------------------------------------------------------------------
+[debug] 
+[debug] [2026-12-06T01:16:00.213Z] >>> [apiv2][query] GET https://firebase-public.firebaseio.com/cli.json [none]
+[debug] [2026-12-06T01:16:04.552Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2026-12-06T01:16:04.552Z] > authorizing via signed-in user (contacto@rosariosperuanos.com)
+[debug] [2026-12-06T01:16:04.552Z] [iam] checking project maquita-art for permissions ["firebase.projects.get","firebasehosting.sites.update"]
+[debug] [2026-12-06T01:16:04.555Z] Checked if tokens are valid: false, expires at: 1796469757449
+[debug] [2026-12-06T01:16:04.555Z] Checked if tokens are valid: false, expires at: 1796469757449
+[debug] [2026-12-06T01:16:04.556Z] > refreshing access token with scopes: []
+[debug] [2026-12-06T01:16:04.558Z] >>> [apiv2][query] POST https://www.googleapis.com/oauth2/v3/token [none]
+[debug] [2026-12-06T01:16:04.559Z] >>> [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2026-12-06T01:16:04.858Z] <<< [apiv2][status] POST https://www.googleapis.com/oauth2/v3/token 400
+[debug] [2026-12-06T01:16:04.858Z] <<< [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[error] Authentication Error: Your credentials are no longer valid. Please run firebase login --reauth
+
+For CI servers and headless environments, generate a new token with firebase login:ci
+[error] Authentication Error: Your credentials are no longer valid. Please run firebase login --reauth
+
+For CI servers and headless environments, generate a new token with firebase login:ci
+[debug] [2026-12-06T01:16:04.860Z] [iam] error while checking permissions, command may fail: Authentication Error: Your credentials are no longer valid. Please run firebase login --reauth
+
+For CI servers and headless environments, generate a new token with firebase login:ci
+[debug] [2026-12-06T01:16:04.863Z] Checked if tokens are valid: false, expires at: 1796469757449
+[debug] [2026-12-06T01:16:04.864Z] Checked if tokens are valid: false, expires at: 1796469757449
+[debug] [2026-12-06T01:16:04.864Z] > refreshing access token with scopes: []
+[debug] [2026-12-06T01:16:04.865Z] >>> [apiv2][query] POST https://www.googleapis.com/oauth2/v3/token [none]
+[debug] [2026-12-06T01:16:04.865Z] >>> [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2026-12-06T01:16:04.996Z] <<< [apiv2][status] POST https://www.googleapis.com/oauth2/v3/token 400
+[debug] [2026-12-06T01:16:04.996Z] <<< [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[error] Authentication Error: Your credentials are no longer valid. Please run firebase login --reauth
+
+For CI servers and headless environments, generate a new token with firebase login:ci
+[error] Authentication Error: Your credentials are no longer valid. Please run firebase login --reauth
+
+For CI servers and headless environments, generate a new token with firebase login:ci
+[debug] [2026-12-06T01:16:04.998Z] Authentication Error: Your credentials are no longer valid. Please run firebase login --reauth
+
+For CI servers and headless environments, generate a new token with firebase login:ci
+[error] 
+[error] Error: Assertion failed: resolving hosting target of a site with no site name or target name. This should have caused an error earlier
+[debug] [2026-12-06T01:16:05.131Z] <<< [apiv2][status] GET https://firebase-public.firebaseio.com/cli.json 200
+[debug] [2026-12-06T01:16:05.132Z] <<< [apiv2][body] GET https://firebase-public.firebaseio.com/cli.json {"cloudBuildErrorAfter":1594252800000,"cloudBuildWarnAfter":1590019200000,"defaultNode10After":1594252800000,"minVersion":"3.0.5","node8DeploysDisabledAfter":1613390400000,"node8RuntimeDisabledAfter":1615809600000,"node8WarnAfter":1600128000000}

@@ -7,8 +7,10 @@
   <title>Maquita. Art — Deco Home | Macramé, Atrapasueños y Quipus en Lima</title>
   <link rel="icon" type="image/jpeg" href="./images/logo-maquita-art.jpg">
   <link rel="apple-touch-icon" href="./images/logo-maquita-art.jpg">
-  <meta name="description" content="Maquita. Art — Deco Home por Maria del Carmen Avila Galvez. +8 años creando atrapasueños, tapices de macramé, quipus y porta maceteros hechos a mano en Lima. Pedidos por WhatsApp.">
-  <meta name="keywords" content="macramé Lima, atrapasueños Perú, tapices macramé, quipus decorativos, porta maceteros macramé, Maquita Art, Deco Home Magdalena del Mar">
+  <meta name="description"
+    content="Maquita. Art — Deco Home por Maria del Carmen Avila Galvez. +8 años creando atrapasueños, tapices de macramé, quipus y porta maceteros hechos a mano en Lima. Pedidos por WhatsApp.">
+  <meta name="keywords"
+    content="macramé Lima, atrapasueños Perú, tapices macramé, quipus decorativos, porta maceteros macramé, Maquita Art, Deco Home Magdalena del Mar">
   <meta name="robots" content="index, follow">
   <link rel="canonical" href="https://maquita-art.web.app/">
 
@@ -16,14 +18,16 @@
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://maquita-art.web.app/">
   <meta property="og:title" content="Maquita. Art — Deco Home | Macramé hecho a mano">
-  <meta property="og:description" content="Atrapasueños, tapices Deco Home, murales, quipus, porta maceteros y artículos de macramé hechos a mano con amor. Coordina tu pedido por WhatsApp.">
+  <meta property="og:description"
+    content="Atrapasueños, tapices Deco Home, murales, quipus, porta maceteros y artículos de macramé hechos a mano con amor. Coordina tu pedido por WhatsApp.">
   <meta property="og:image" content="https://maquita-art.web.app/images/hero-deco-home.jpg">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta property="og:locale" content="es_PE">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Maquita. Art — Deco Home | Macramé hecho a mano">
-  <meta name="twitter:description" content="Atrapasueños, tapices, quipus y porta maceteros hechos a mano en Lima. Pedidos por WhatsApp.">
+  <meta name="twitter:description"
+    content="Atrapasueños, tapices, quipus y porta maceteros hechos a mano en Lima. Pedidos por WhatsApp.">
   <meta name="twitter:image" content="https://maquita-art.web.app/images/hero-deco-home.jpg">
   <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
   <script id="tailwind-config" data-stitch-original-src="3dd7c46dba8efe03===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
@@ -182,6 +186,22 @@
       direction: ltr;
       vertical-align: middle;
     }
+      .smkp-credit-card { display: inline-flex; align-items: center; gap: 14px; padding: 10px 18px; border-radius: 14px; background: #FFFFFF; border: 1px solid rgba(255,255,255,0.2); box-shadow: 0 6px 20px rgba(0,0,0,0.18); text-decoration: none; transition: transform 150ms ease-out; }
+    .smkp-credit-card:hover { transform: translateY(-2px); }
+    .cube-3d-wrapper.nav-cube { width: 34px; height: 34px; perspective: 240px; flex-shrink: 0; }
+    .cube-3d-inner { width: 100%; height: 100%; position: relative; transform-style: preserve-3d; animation: smkpCubeSpin 9s infinite linear; }
+    .cube-face { position: absolute; width: 34px; height: 34px; background-size: cover; background-position: center; border: 1px solid rgba(0,0,0,0.08); backface-visibility: visible; }
+    .cube-front { background-image: url('./images/smkp/cube-face-front.png'); transform: rotateY(0deg) translateZ(17px); }
+    .cube-back { background-image: url('./images/smkp/cube-face-back.png'); transform: rotateY(180deg) translateZ(17px); }
+    .cube-right { background-image: url('./images/smkp/cube-face-right.png'); transform: rotateY(90deg) translateZ(17px); }
+    .cube-left { background-image: url('./images/smkp/cube-face-left.png'); transform: rotateY(-90deg) translateZ(17px); }
+    .cube-top { background-image: url('./images/smkp/cube-face-top.png'); transform: rotateX(90deg) translateZ(17px); }
+    .cube-bottom { background-image: url('./images/smkp/cube-face-bottom.png'); transform: rotateX(-90deg) translateZ(17px); }
+    @keyframes smkpCubeSpin { 0% { transform: rotateX(-12deg) rotateY(0deg); } 100% { transform: rotateX(-12deg) rotateY(360deg); } }
+    .official-wordmark { display: inline-flex; flex-direction: column; align-items: flex-start; line-height: 1; border-left: 1px solid #e5e7eb; padding-left: 12px; }
+    .official-wordmark .wordmark-glyph { display: block; width: 100%; height: 28px; overflow: hidden; }
+    .official-wordmark .wordmark-glyph img { width: 100%; height: 100%; display: block; object-fit: contain; transform: scale(3.2); transform-origin: center center; }
+    .official-wordmark small { font-family: 'Spline Sans Mono', sans-serif; font-size: 9px; font-weight: 600; letter-spacing: 0.08em; color: #1f2937; margin-top: 3px; }
   </style>
 </head>
 
@@ -192,7 +212,8 @@
     <div class="bg-light-tertiary text-light-on-tertiary py-gutter-sm px-gutter-lg">
       <div class="max-w-6xl mx-auto flex items-center justify-center gap-gutter-sm">
         <span class="material-symbols-outlined text-body-md" aria-hidden="true">local_shipping</span>
-        <span class="font-label text-label-sm uppercase" data-design-text-token="label-sm">ENVÍOS A TODO EL PERÚ VÍA SHALOM · LIMA Y PROVINCIAS</span>
+        <span class="font-label text-label-sm uppercase" data-design-text-token="label-sm">ENVÍOS A TODO EL PERÚ VÍA
+          SHALOM · LIMA Y PROVINCIAS</span>
       </div>
     </div>
 
@@ -463,13 +484,19 @@
       <section class="py-section px-gutter-lg">
         <div class="max-w-5xl mx-auto grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-center">
           <div class="lg:col-span-6 flex flex-col gap-gutter-md">
-            <span class="font-label text-label-sm text-light-primary uppercase" data-design-text-token="label-sm">EN EL TALLER</span>
-            <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-on-surface" data-design-text-token="headline-lg">Cada nudo hecho a mano con dedicación</h2>
-            <p class="font-body text-body-md md:text-body-lg text-light-on-surface-variant text-pretty" data-design-text-token="body-lg">
-              Mira de cerca cómo cobran vida nuestros tapices, quipus, atrapasueños y porta maceteros hechos a mano con dedicación.
+            <span class="font-label text-label-sm text-light-primary uppercase" data-design-text-token="label-sm">EN EL
+              TALLER</span>
+            <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-on-surface"
+              data-design-text-token="headline-lg">Cada nudo hecho a mano con dedicación</h2>
+            <p class="font-body text-body-md md:text-body-lg text-light-on-surface-variant text-pretty"
+              data-design-text-token="body-lg">
+              Mira de cerca cómo cobran vida nuestros tapices, quipus, atrapasueños y porta maceteros hechos a mano con
+              dedicación.
             </p>
             <div>
-              <a href="https://wa.me/51967124904?text=Hola%20Maquita.%20Art%2C%20vi%20el%20video%20de%20su%20taller%20y%20quiero%20cotizar%20una%20pieza." target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-md rounded-full bg-whatsapp text-on-whatsapp font-body text-label-lg hover:opacity-95 transition-opacity duration-state-change ease-state-change">
+              <a href="https://wa.me/51967124904?text=Hola%20Maquita.%20Art%2C%20vi%20el%20video%20de%20su%20taller%20y%20quiero%20cotizar%20una%20pieza."
+                target="_blank" rel="noopener noreferrer"
+                class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-md rounded-full bg-whatsapp text-on-whatsapp font-body text-label-lg hover:opacity-95 transition-opacity duration-state-change ease-state-change">
                 <span class="material-symbols-outlined text-title-md" aria-hidden="true">chat</span>
                 <span data-design-text-token="label-lg">Cotizar por WhatsApp</span>
               </a>
@@ -477,8 +504,10 @@
           </div>
 
           <div class="lg:col-span-6 flex justify-center">
-            <div class="w-full max-w-xs sm:max-w-sm rounded-xl overflow-hidden border border-light-outline-variant bg-light-surface-container-low">
-              <video controls playsinline preload="metadata" poster="./images/hero-deco-home.jpg" class="w-full aspect-[9/16] object-cover">
+            <div
+              class="w-full max-w-xs sm:max-w-sm rounded-xl overflow-hidden border border-light-outline-variant bg-light-surface-container-low">
+              <video controls playsinline preload="metadata" poster="./images/hero-deco-home.jpg"
+                class="w-full aspect-[9/16] object-cover">
                 <source src="./video/maquita-taller.mp4" type="video/mp4">
                 Tu navegador no soporta la reproducción de video.
               </video>
@@ -607,14 +636,40 @@
 
     <!-- Footer -->
     <footer class="bg-light-inverse-surface text-light-inverse-on-surface py-gutter-xl px-gutter-lg">
-      <div class="max-w-6xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-gutter-md">
-        <div class="flex items-center gap-gutter-md">
-          <img src="./images/logo-maquita-art.jpg" alt="Maquita. Art" class="w-10 h-10 rounded-full object-cover">
-          <span class="font-body text-body-md" data-design-text-token="body-md">Maquita. Art — Deco Home · Maria del
-            Carmen Avila Galvez · Magdalena del Mar, Lima</span>
+      <div class="max-w-6xl mx-auto flex flex-col gap-gutter-lg">
+        <div class="flex flex-col sm:flex-row items-center justify-between gap-gutter-md">
+          <div class="flex items-center gap-gutter-md">
+            <img src="./images/logo-maquita-art.jpg" alt="Maquita. Art" class="w-10 h-10 rounded-full object-cover">
+            <span class="font-body text-body-md" data-design-text-token="body-md">Maquita. Art — Deco Home · Maria del
+              Carmen Avila Galvez · Magdalena del Mar, Lima</span>
+          </div>
+          <span class="font-label text-label-sm tabular-nums" data-design-text-token="label-sm">+51 967 124 904 ·
+            @maquita.art</span>
         </div>
-        <span class="font-label text-label-sm tabular-nums" data-design-text-token="label-sm">+51 967 124 904 ·
-          @maquita.art</span>
+
+        <div
+          class="pt-gutter-md border-t border-white/10 flex flex-col sm:flex-row items-center justify-between gap-gutter-sm">
+          <span class="font-label text-label-sm text-light-inverse-on-surface/75 uppercase">Desarrollo web &amp;
+            tecnología por:</span>
+          <a href="https://somosmarketingperu.com" target="_blank" rel="noopener noreferrer" class="smkp-credit-card"
+            aria-label="Realizado por Somos Marketing Perú E.I.R.L.">
+            <div class="cube-3d-wrapper nav-cube" aria-hidden="true">
+              <div class="cube-3d-inner">
+                <div class="cube-face cube-front"></div>
+                <div class="cube-face cube-back"></div>
+                <div class="cube-face cube-right"></div>
+                <div class="cube-face cube-left"></div>
+                <div class="cube-face cube-top"></div>
+                <div class="cube-face cube-bottom"></div>
+              </div>
+            </div>
+            <span class="official-wordmark">
+              <span class="wordmark-glyph"><img src="./images/smkp/cube-face-somos-oficial.png" alt="Somos" width="120"
+                  height="24"></span>
+              <small>MARKETING PERÚ E.I.R.L.</small>
+            </span>
+          </a>
+        </div>
       </div>
     </footer>
 
@@ -632,10 +687,13 @@
   </div>
 
   <!-- Quick View Modal (POO: QuickViewModal.js) -->
-  <div id="quick-view-modal" class="hidden fixed inset-0 z-50 flex items-center justify-center p-gutter-md" role="dialog" aria-modal="true" aria-labelledby="qv-title">
+  <div id="quick-view-modal" class="hidden fixed inset-0 z-50 flex items-center justify-center p-gutter-md"
+    role="dialog" aria-modal="true" aria-labelledby="qv-title">
     <div data-modal-backdrop class="fixed inset-0 bg-black/50 backdrop-blur-sm"></div>
-    <div class="relative z-10 w-full max-w-3xl bg-light-surface-container-lowest border border-light-outline-variant rounded-xl overflow-hidden shadow-xl grid grid-cols-1 md:grid-cols-12">
-      <button type="button" data-modal-close aria-label="Cerrar vista rápida" class="absolute top-3 right-3 z-20 w-9 h-9 rounded-full bg-light-surface-container-lowest border border-light-outline-variant flex items-center justify-center text-light-on-surface hover:bg-light-surface-container">
+    <div
+      class="relative z-10 w-full max-w-3xl bg-light-surface-container-lowest border border-light-outline-variant rounded-xl overflow-hidden shadow-xl grid grid-cols-1 md:grid-cols-12">
+      <button type="button" data-modal-close aria-label="Cerrar vista rápida"
+        class="absolute top-3 right-3 z-20 w-9 h-9 rounded-full bg-light-surface-container-lowest border border-light-outline-variant flex items-center justify-center text-light-on-surface hover:bg-light-surface-container">
         <span class="material-symbols-outlined text-title-md" aria-hidden="true">close</span>
       </button>
 
@@ -673,7 +731,8 @@
         </div>
 
         <div class="pt-gutter-sm border-t border-light-outline-variant flex flex-col sm:flex-row gap-gutter-sm">
-          <a data-qv-wa href="https://wa.me/51967124904" target="_blank" rel="noopener noreferrer" class="flex-1 inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-sm rounded-full bg-whatsapp text-on-whatsapp font-body text-label-lg hover:opacity-95 transition-opacity duration-state-change ease-state-change">
+          <a data-qv-wa href="https://wa.me/51967124904" target="_blank" rel="noopener noreferrer"
+            class="flex-1 inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-sm rounded-full bg-whatsapp text-on-whatsapp font-body text-label-lg hover:opacity-95 transition-opacity duration-state-change ease-state-change">
             <span class="material-symbols-outlined text-title-md" aria-hidden="true">chat</span>
             <span>Pedir por WhatsApp</span>
           </a>
